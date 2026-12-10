@@ -1,0 +1,4 @@
+lib/
+build/
+output/
+__pycache__/
